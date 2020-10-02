@@ -1,5 +1,8 @@
 > Note: This guide assumes you know how to use GitHub. If not, read [this](https://github.com/LittleImprovementsCustom/LittleImprovementsCustom/wiki/Using-GitHub) first.
 
+This is a step-by-step walkthrough on adding modules to LIC.  
+If you would like an example commit, check out [this](https://github.com/LittleImprovementsCustom/LittleImprovementsCustom/commit/17adbb8aae2087412ccb56d867b3018c6ea7b5e5).
+
 ## Deciding on an ID
 
 Decide on an ID for your module, which is normally very similar to the name.  
