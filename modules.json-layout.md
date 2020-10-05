@@ -17,10 +17,10 @@ A `*` denotes that this is unnecessary if the module is hidden.
         
         "hidden": false,  // [optional] if this is set to true, this pack will not be displayed on the website. used for invisible merged packs
 
-        "incompatibilities": [  // [optional] the list of modules this is incompatible with
+        "merges": [  // [optional] the list of modules this should be merged with if they have conflicting files
             {
-                "id": "connectedSmoothStone",  // the id of the incompatible pack
-                "useInstead": "honeyJarPlusConnectedSmoothStone"  // the id of the pack to replace the two incompatible packs with
+                "id": "connectedSmoothStone",  // the id of the mergeable pack
+                "mergeWith": "honeyJarPlusConnectedSmoothStone"  // the id of the pack to replace the two mergeable packs with
             }
         ]
         
