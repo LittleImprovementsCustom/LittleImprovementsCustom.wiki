@@ -5,24 +5,26 @@ A `*` denotes that this is unnecessary if the module is hidden.
 [  // the root of the file
     {  // each module has its own object
 
-        "id": "honeyJar",  // the id of the pack
+        "id": "honeyJar",  // the id of the module
 
         "label": "Honey Jar",  // the label displayed on the website *
 
         "description": "Changes honey bottle to a jar of honey, and renames the item.",  // the description displayed on the website *
 
-        "iconType": "gif",  // [optional] the file extension of the pack icon. defaults to "png" if not included. *
+        "iconType": "gif",  // [optional] the file extension of the module icon. defaults to "png" if not included. *
 
         "category": // which category to put the module in on the pack picker. options are "aesthetic", "utility" and "fixes". defaults to "aesthetic.
         
-        "hidden": false,  // [optional] if this is set to true, this pack will not be displayed on the website. used for invisible merged packs
+        "hidden": false,  // [optional] if this is set to true, this module will not be displayed on the website. used for invisible merged packs
 
         "merges": [  // [optional] the list of modules this should be merged with if they have conflicting files
             {
-                "id": "connectedSmoothStone",  // the id of the mergeable pack
-                "mergeWith": "honeyJarPlusConnectedSmoothStone"  // the id of the pack to replace the two mergeable packs with
+                "id": "connectedSmoothStone",  // the id of the mergeable module
+                "mergeWith": "honeyJarPlusConnectedSmoothStone"  // the id of the pack to replace the two mergeable module with
             }
-        ]
+        ],
+        
+        "incompatibilities": ["lecternBottom"] // a list of modules that should not be able to be selected alongside this module
         
     }
 ]
