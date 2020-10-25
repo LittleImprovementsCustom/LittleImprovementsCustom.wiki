@@ -1,3 +1,4 @@
 If you want to add modules that change lang files, you should not add them as you would usually add any other file. Instead you should create a new file at `/storage/lang/moduleID.json`, and fill it with the correct data.  
 Use [this](https://github.com/LittleImprovementsCustom/LittleImprovementsCustom/blob/master/storage/lang/honeyJar.json) file as an example.  
-You also need to set `lang` to `true` in [modules.json](https://github.com/LittleImprovementsCustom/LittleImprovementsCustom/wiki/modules.json-layout).
+You also need to set `lang` to `true` in [modules.json](https://github.com/LittleImprovementsCustom/LittleImprovementsCustom/wiki/modules.json-layout).  
+Lang modules can also have normal files in `/storage/modules/moduleID/`, although it is not required.
