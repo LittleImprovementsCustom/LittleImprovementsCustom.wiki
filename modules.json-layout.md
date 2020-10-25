@@ -23,6 +23,13 @@ A `*` denotes that this is unnecessary if the module is hidden.
                 "mergeWith": "honeyJarPlusConnectedSmoothStone"  // the id of the pack to replace the two mergeable module with
             }
         ],
+
+        "prefers": [ // [optional] a way to only use one module when a certain two are selected
+            {
+                "id": "obsidianEnderChest", // the module to compare with                
+                "delete": "honeyJar" // the module to delete, either honeyJar or obsidianEnderChest
+            }
+        ],
         
         "incompatibilities": ["lecternBottom"] // a list of modules that should not be able to be selected alongside this module
         
