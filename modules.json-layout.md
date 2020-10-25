@@ -13,9 +13,11 @@ A `*` denotes that this is unnecessary if the module is hidden.
 
         "iconType": "gif",  // [optional] the file extension of the module icon. defaults to "png" if not included. *
 
-        "category": // which category to put the module in on the pack picker. options are "aesthetic", "utility" and "fixes". defaults to "aesthetic.
+        "category":  // which category to put the module in on the pack picker. options are "aesthetic", "utility" and "fixes". defaults to "aesthetic".
         
-        "hidden": false,  // [optional] if this is set to true, this module will not be displayed on the website. used for invisible merged packs
+        "hidden": false,  // [optional] if this is set to true, this module will not be displayed on the website. used for invisible merged packs. defaults to false.
+
+        "lang": true,  // [optional] whether or not this is a lang module: https://github.com/LittleImprovementsCustom/LittleImprovementsCustom/wiki/Lang-modules
 
         "merges": [  // [optional] the list of modules this should be merged with if they have conflicting files
             {
@@ -24,14 +26,14 @@ A `*` denotes that this is unnecessary if the module is hidden.
             }
         ],
 
-        "prefers": [ // [optional] a way to only use one module when a certain two are selected
+        "prefers": [  // [optional] a way to only use one module when a certain two are selected
             {
-                "id": "obsidianEnderChest", // the module to compare with                
-                "delete": "honeyJar" // the module to delete, either honeyJar or obsidianEnderChest
+                "id": "obsidianEnderChest",  // the module to compare with                
+                "delete": "honeyJar"  // the module to delete, either honeyJar or obsidianEnderChest
             }
         ],
         
-        "incompatibilities": ["lecternBottom"] // a list of modules that should not be able to be selected alongside this module
+        "incompatibilities": ["lecternBottom"]  // a list of modules that should not be able to be selected alongside this module
         
     }
 ]
