@@ -11,10 +11,12 @@ A `*` denotes that this is unnecessary if the module is hidden.
 
         "description": "Changes honey bottle to a jar of honey, and renames the item.",  // the description displayed on the website *
 
+        "category":  // which category to put the module in on the pack picker. options are "aesthetic", "utility" and "fixes". defaults to "aesthetic".
+
+        "author": "Beatso" // the author of the pack. will be displayed on the picker
+        
         "iconType": "gif",  // [optional] the file extension of the module icon. defaults to "png" if not included. *
 
-        "category":  // which category to put the module in on the pack picker. options are "aesthetic", "utility" and "fixes". defaults to "aesthetic".
-        
         "hidden": false,  // [optional] if this is set to true, this module will not be displayed on the website. used for invisible merged packs. defaults to false.
 
         "lang": true,  // [optional] whether or not this is a lang module: https://github.com/LittleImprovementsCustom/LittleImprovementsCustom/wiki/Lang-modules
