@@ -10,8 +10,8 @@ If you're not part of the team but would like to suggest changes (such as a new 
 I recommend using [GitHub desktop](https://desktop.github.com/).
 
 * Download, install and sign in.
-* Before you make any changes, press "Fetch Origin" at the top of GitHub desktop.
 * You'll next want to [clone this repo](https://docs.github.com/en/free-pro-team@latest/desktop/contributing-and-collaborating-using-github-desktop/cloning-a-repository-from-github-to-github-desktop).
+* Before you ever make any changes, press "Fetch Origin" at the top of GitHub desktop.
 * If you're trying to add modules, check out [this guide](https://github.com/LittleImprovementsCustom/LittleImprovementsCustom/wiki/Adding-modules), and add/edit the necessary files.
 * You'll then need to [commit](https://docs.github.com/en/free-pro-team@latest/desktop/contributing-and-collaborating-using-github-desktop/committing-and-reviewing-changes-to-your-project) your changes. Give it a descriptive summary such as "add honeyJar module".
 * Next, you need to [push](https://docs.github.com/en/free-pro-team@latest/desktop/contributing-and-collaborating-using-github-desktop/pushing-changes-to-github) your changes.
